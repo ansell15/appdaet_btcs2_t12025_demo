@@ -1,0 +1,29 @@
+# PyCharm specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.vscode/
+
+# Python specific files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+venv/
+env/
+.env
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
